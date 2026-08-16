@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <section class="hero">
+    <!-- sky -->
+    <div class="sky"></div>
+
+    <!-- ground -->
+    <div class="ground"></div>
+
+    <!-- scene -->
+    <img class="art cloud cloud-a" src="assets/trimmed/cloud.png" alt="" />
+    <img class="art cloud cloud-b" src="assets/trimmed/cloud.png" alt="" />
+    <img class="art cloud cloud-c" src="assets/trimmed/cloud.png" alt="" />
+    <img class="art cloud cloud-d" src="assets/trimmed/cloud.png" alt="" />
+    <img class="art cloud cloud-e" src="assets/trimmed/cloud.png" alt="" />
+    <img class="art kite"  src="assets/trimmed/kite.png"         alt="" />
+    <img class="art sun"   src="assets/trimmed/sun.png"          alt="" />
+    <img class="art pot"   src="assets/trimmed/flower-pot.png"   alt="" />
+    <img class="art title" src="assets/trimmed/title.png"        alt="Portfolio" />
+    <div class="kid-wrap">
+      <img class="art kid" src="assets/trimmed/boy-cat.png" alt="" />
+      <button class="boy-hit" type="button" aria-label="Boy ko ice cream fekne do"></button>
+    </div>
+
+    <!-- paper grain -->
+    <div class="grain"></div>
+  </section>
+
+  <!-- crayon jaisi kaanpti hui edges ke liye filter -->
+  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <defs>
+      <filter id="wobble">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="7" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5"
+                           xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- udta hua ice cream (click par banta hai) -->
+  <template id="tpl-cone">
+    <div class="cone-fly" aria-hidden="true">
+      <svg viewBox="0 0 120 170">
+        <g class="crayon">
+          <path class="ic-cone" d="M42 96 L78 96 L64 158 Q60 166 56 158 Z"/>
+          <path class="ic-cone-line" d="M48 112 L72 112 M52 128 L68 128 M56 144 L64 144"/>
+          <path class="ic-scoop" d="M60 18 Q92 18 96 52 Q100 82 84 96
+                                     Q76 88 68 96 Q60 88 52 96 Q44 88 36 96
+                                     Q20 82 24 52 Q28 18 60 18 Z"/>
+          <path class="ic-shine" d="M46 40 Q54 30 66 32"/>
+        </g>
+      </svg>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
